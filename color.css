@@ -1,0 +1,238 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+
+body { background-color: #ffffff; color: #1a1a1a; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #f0f0f0;
+}
+.logo { font-size: 24px; font-weight: 800; }
+.logo span { color: #0066ff; }
+.nav-links { display: flex; list-style: none; gap: 30px; align-items: center; }
+.nav-links a { text-decoration: none; color: #555; font-weight: 500; }
+.btn-primary { background: #0066ff; padding: 8px 20px; border-radius: 6px; }
+.btn-primary a { color: white; }
+
+/* Hero Section */
+.hero { text-align: center; padding: 60px 5% 20px; }
+.hero h1 { font-size: 3.5rem; letter-spacing: -1px; margin-bottom: 15px; }
+.hero p { color: #666; font-size: 1.2rem; margin-bottom: 30px; }
+
+.actions { display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 50px; }
+#gen-btn { background: #000; color: #fff; border: none; padding: 15px 30px; border-radius: 10px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+#gen-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.key { background: #eee; padding: 3px 8px; border-radius: 4px; font-family: monospace; }
+
+/* Palette Grid */
+.palette-grid {
+    display: flex;
+    height: 350px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+.color-item {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 30px;
+    transition: all 0.4s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.hex {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Brands Section */
+.brands { text-align: center; padding: 50px 0; border-top: 1px solid #f9f9f9; }
+.brands p { font-size: 0.8rem; letter-spacing: 2px; color: #aaa; margin-bottom: 20px; }
+.brand-icons { display: flex; justify-content: center; gap: 40px; font-weight: 900; color: #ddd; font-size: 1.5rem; }
+.hover-heading {
+    font-size: 3.5rem;
+    font-weight: 900;
+    cursor: default;
+    display: inline-block;
+    line-height: 1.2;
+}
+
+/* Har letter ek span ban jayega */
+.hover-heading span {
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block; /* Animation smooth karne ke liye */
+}
+
+/* Mouse le jaane par color change aur thoda upar uthna */
+.hover-heading span:hover {
+    transform: translateY(-5px); /* Letter thoda upar move hoga */
+}
+
+/* Container jo content ko beech mein rakhega */
+.container {
+    max-width: 1200px; /* Aap ise apne hisab se adjust kar sakte hain */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logos Section ki Styling */
+.clients-section {
+    background-color: #ffffff; /* White background */
+    padding: 50px 0; /* Upar-niche space */
+    text-align: center; /* Title ko beech mein karne ke liye */
+}
+
+/* Heading ki Styling (Gray small caps text) */
+.section-title {
+    color: #888888; /* Halka gray color */
+    font-size: 14px; /* Chhota font */
+    letter-spacing: 2px; /* Letters ke beech mein space */
+    text-transform: uppercase; /* Saare letters CAPITAL */
+    margin-bottom: 40px; /* Logos ke upar space */
+    font-weight: 600;
+}
+
+/* Logos ko ek line mein laane ke liye (Flexbox) */
+.logos-wrapper {
+    display: flex;
+    justify-content: center; /* Logos ko horizontally beech mein karein */
+    align-items: center; /* Logos ko vertically ek barabar karein */
+    gap: 40px; /* Logos ke beech ka gap */
+    flex-wrap: wrap; /* Agar space kam ho toh logos agli line par chale jayein */
+}
+
+/* Individual Logo ki Styling */
+.client-logo {
+    max-height: 40px; /* Logos ki height ek jaisi rakhein */
+    max-width: 150px; /* Logos ko bahut bada hone se rokein */
+    width: auto; /* Width auto taki ratio sahi rahe */
+    height: auto;
+    opacity: 0.6; /* Logos ko thoda transparent banayein (Faded look) */
+    transition: opacity 0.3s ease; /* Hover animation ke liye */
+}
+
+/* Hover effect: Mouse le jaane par logo clear dikhega */
+.client-logo:hover {
+    opacity: 1; /* Pura dark ho jayega */
+    cursor: pointer;
+}
+
+/* About Section Styling */
+.about-section {
+    padding: 80px 10%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+}
+
+/* Left Text Styling */
+.about-text {
+    flex: 1.2;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    color: #1a1a1a;
+}
+
+.about-text strong {
+    font-weight: 700;
+}
+
+/* Right Card Styling */
+.color-card-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.card-label {
+    font-family: 'Permanent Marker', cursive, sans-serif; /* Handwriting font feel ke liye */
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+    transform: rotate(-5deg); /* Halka sa tilda */
+    display: block;
+}
+
+.color-info-card {
+    background-color: #f5f5f5; /* Light gray background */
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.color-swatch {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.color-details h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    font-weight: 800;
+}
+
+.hex-value {
+    display: block;
+    font-family: monospace;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.color-details p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Responsive: Mobile par ek ke niche ek dikhega */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .color-info-card {
+        text-align: left;
+    }
+}
+
+.scrub-container {
+    padding: 100px 20px;
+    background-color: #fff;
+    text-align: center;
+    overflow: hidden;
+}
+
+#scrub-text {
+    font-size: 5rem;
+    font-weight: 900;
+    color: #f0f0f0; /* Bohot halka color, video ki tarah */
+    cursor: default;
+    display: inline-block;
+    line-height: 1.1;
+    user-select: none; /* Text select nahi hoga mouse ghumane par */
+}
+
+/* Individual letters ki styling */
+#scrub-text span {
+    transition: color 0.1s ease;
+}

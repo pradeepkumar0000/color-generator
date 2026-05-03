@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorPro | Clean Palette Generator</title>
+    <link rel="stylesheet" href="color.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Color<span>Pro</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Explore</a></li>
+            <li><a href="#">Tools</a></li>
+            <li class="btn-primary"><a href="#">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <main class="hero">
+        <div class="content">
+            <h1 id="animated-heading" class="hover-heading">The super fast color palettes generator!</h1>
+            <p>Generate beautiful color schemes for your designs instantly.</p>
+            <div class="actions">
+                <button id="gen-btn">Generate New Palette</button>
+                <span>or press <code class="key">Spacebar</code></span>
+            </div>
+        </div>
+
+        <div class="palette-grid" id="palette">
+            <div class="color-item"><span class="hex">#FFFFFF</span></div>
+            <div class="color-item"><span class="hex">#FFFFFF</span></div>
+            <div class="color-item"><span class="hex">#FFFFFF</span></div>
+            <div class="color-item"><span class="hex">#FFFFFF</span></div>
+            <div class="color-item"><span class="hex">#FFFFFF</span></div>
+        </div>
+    </main>
+
+ <section class="clients-section">
+    <div class="container">
+        <p class="section-title">TRUSTED BY 8+ MILLION CREATIVE MINDS AND TOP COMPANIES</p>
+        
+        <div class="logos-wrapper">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Dropbox_logo_2017.svg/1280px-Dropbox_logo_2017.svg.png" alt="dropbox" class="client-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Warner_Bros_Pictures_2023_Print_color.svg/1280px-Warner_Bros_Pictures_2023_Print_color.svg.png" alt="warner bros" class="client-logo">
+            <img src="https://pngimg.com/uploads/github/github_PNG25.png" alt="" class="client-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvh-j7HsTHJ8ZckknAoiZMx9VcFmsFkv72g&s" alt="Apple logo" class="client-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Disney_logo.png" alt="Disney logo" class="client-logo">
+            <img src="https://cdn-icons-png.freepik.com/512/5968/5968624.png" alt="Airbnb logo" class="client-logo">
+            <img src="https://download.logo.wine/logo/Microsoft/Microsoft-Logo.wine.png" alt="Dropbox logo" class="client-logo">
+        </div>
+    </div>
+</section>
+<section class="about-section">
+    <div class="about-container">
+        <div class="about-text">
+            <p>
+                <strong>ColorPro</strong> is the lightning-fast, ultra-intuitive color palette 
+                generator for designers, creators, and anyone seeking visual 
+                harmony. Instantly generate beautiful palettes by <strong>hitting the 
+                spacebar</strong>, or explore millions of popular ones. Extract colors 
+                from images, check accessibility, and preview them on real 
+                designs. Organize your palettes into projects and export them 
+                in multiple formats—effortlessly across web, apps, and 
+                plugins. <strong>Now with AI!</strong>
+            </p>
+        </div>
+
+        <div class="color-card-wrapper">
+            <div class="card-label">COLOR OF THE DAY <span class="arrow">➔</span></div>
+           <div class="color-info-card">
+    <div id="daily-swatch" class="color-swatch"></div> <div class="color-details">
+        <span id="daily-hex" class="hex-value">#0070FF</span> <h3 id="daily-name">Digital Blue</h3> <p id="daily-desc">Dynamic, modern blue energizes visual spaces...</p> </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="scrub-container">
+    <h2 id="scrub-text">Make something <br> colorfull!</h2>
+</section>
+
+
+    <script src="color.js"></script>
+</body>
+</html>
